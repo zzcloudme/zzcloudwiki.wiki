@@ -12,4 +12,4 @@
 ![](https://www.zzcloud.me/wiki/3.png)
 下载完成后解压客户端，并把下载SSR配置文件(gui-config.json)放到客户端exe文件同级目录，如下图
 ![](https://www.zzcloud.me/wiki/4.png)
-然后运行客户端(ShadowsocksR4.0.exe)，代理模式选择PAC，PAC选择更新PAC为GFWlist，代理规则选择全局，勾选上负载均衡。
+然后运行客户端(ShadowsocksR4.0.exe)，找到电脑右下角客户端图标，选中图标，然后右键，代理模式选择PAC，PAC选择更新PAC为GFWlist，代理规则选择全局，勾选上负载均衡。
