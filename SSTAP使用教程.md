@@ -22,4 +22,4 @@
 ### 5.代理模式设置
 玩游戏一般可设置为全局或者不代理中国IP。
 
-![](https://www.zzcloud.me/wiki/s5.png)
+![](https://www.zzcloud.me/wiki/s6.png)
